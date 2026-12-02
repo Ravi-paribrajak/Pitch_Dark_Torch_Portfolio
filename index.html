@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ravi Paribrajak — bring a torch</title>
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Ravi Paribrajak's portfolio. It's pitch dark. Your cursor is a torch.">
+<link rel="icon" href="assets/ravi.webp">
+<!-- only the scribble font comes from Google; Bricolage + JetBrains Mono are bundled in /fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<main class="room" id="room">
+
+  <header class="topbar">
+    <a class="mark" href="#" aria-label="Ravi Paribrajak">rp<span>.</span></a>
+    <nav>
+      <a href="#work">Builds</a>
+      <a href="#code">Code</a>
+      <a class="handle-link" data-link="youtube" href="#" target="_blank" rel="noopener">@Ravi_Paribrajak</a>
+      <button class="mute" id="muteBtn" type="button" aria-label="Mute sound" title="Mute (M)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="spk" d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="about">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="signal"></span>Developer &amp; creator</p>
+      <h1 class="name" id="name">Ravi <em>Paribrajak.</em></h1>
+
+      <div class="pad-wrap">
+        <span class="cast" id="padCast" aria-hidden="true"></span>
+        <button class="flipbook" id="flipbook" type="button" aria-label="Turn the page">
+          <span class="paper-base" aria-hidden="true"></span>
+          <span class="paper-stack" id="paperStack" aria-hidden="true">
+            <span class="sheet" id="sheet"><small>I build</small><strong id="sheetWord">Mac apps.</strong><i id="sheetIndex">01 / 05</i></span>
+          </span>
+          <span class="binding" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </button>
+
+        <div class="note" aria-hidden="true">
+          <span>you're not<br>supposed to<br>be here</span>
+          <svg class="arrow" viewBox="0 0 120 120"><path d="M14 10 C 40 22, 70 40, 86 74 C 90 84, 92 92, 94 104"/><path d="M80 92 L 94 106 L 104 88"/></svg>
+        </div>
+      </div>
+
+      <p class="about">Websites, Mac apps and iPhone apps that each do one surprising thing, filmed while I build them. Every build ships with its source.</p>
+    </div>
+
+    <!-- the Workbench monitor: off in the dark, powers on with the room lights -->
+    <div class="bench" id="bench">
+      <span class="cast" id="benchCast" aria-hidden="true"></span>
+      <div class="terminal" id="terminal">
+        <div class="crt-rim">
+          <div class="crt" id="crt">
+            <div class="crt-on">
+              <div class="scope-grid" aria-hidden="true"></div>
+              <img class="crt-photo" id="crtPhoto" src="assets/ravi.webp" alt="Ravi Paribrajak">
+              <img class="crt-poster" id="crtPoster" alt="" hidden>
+              <div class="phosphor" aria-hidden="true"></div>
+              <span class="screen-tl" aria-hidden="true">● &nbsp;SIGNAL IN</span>
+              <span class="screen-tr" id="chCode" aria-hidden="true">CH 01</span>
+              <div class="screen-readout"><span id="chName">Ravi Paribrajak</span><small id="chSub">Developer &amp; creator</small></div>
+              <span class="scope-bars" aria-hidden="true"></span>
+            </div>
+            <div class="glare" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="console-strip">
+          <div class="model-name"><strong>Workbench</strong><span>RP–03</span></div>
+          <div class="speaker-slots" aria-hidden="true"></div>
+          <div class="tuning">
+            <button id="chPrev" type="button" aria-label="Previous channel">◂</button>
+            <button id="chNext" type="button" aria-label="Next channel">▸</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work">
+    <div class="work-head">
+      <div>
+        <p class="eyebrow"><i class="section-mark"></i>Selected builds</p>
+        <h2>On the wall<span>.</span></h2>
+      </div>
+      <span class="wall-meta" id="wallMeta"></span>
+    </div>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <!-- ============ CODE ============ -->
+  <section class="cta" id="code">
+    <h2>Want the code? <em>It's free.</em></h2>
+    <div class="cta-actions">
+      <a class="pill primary" id="codeBtn" href="#" target="_blank" rel="noopener">Get the code <span class="arrow-circle" aria-hidden="true">→</span></a>
+      <a class="pill ghost" data-link="youtube" href="#" target="_blank" rel="noopener">Watch on YouTube</a>
+    </div>
+    <span class="handle">@Ravi_Paribrajak</span>
+  </section>
+
+  <!-- the room -->
+  <div class="shelf" aria-hidden="true"></div>
+  <button class="switch" id="switch" type="button" aria-label="Light switch">
+    <span class="plate"><span class="screw"></span><span class="rocker"><i></i></span><span class="screw"></span></span>
+  </button>
+  <div class="skirting" aria-hidden="true"></div>
+
+  <!-- where the cat hides (positions set in CSS) -->
+  <i class="spot" data-spot="floorL"></i>
+  <i class="spot" data-spot="shelf"></i>
+  <i class="spot" data-spot="floorR"></i>
+
+  <div class="eyes" id="eyes" aria-hidden="true"><i></i><i></i></div>
+  <div class="runner" id="runner" aria-hidden="true">
+    <svg viewBox="0 0 120 70"><g class="cat-body"><path class="tail" d="M28 36C16 34 8 26 7 14"/><ellipse cx="56" cy="40" rx="32" ry="12.5"/><ellipse cx="83" cy="35" rx="12" ry="11"/><circle cx="96" cy="27" r="11"/><ellipse cx="105.5" cy="30.5" rx="5" ry="4"/><path d="M87.5 21 90 8.5l7 9.5zM98 17.5l7-9 1 12.5z"/><path class="leg" d="M84 44l15 13M78 46l9 15M36 46l-17 9M44 49l-11 13"/></g><ellipse class="eye" cx="99" cy="25.5" rx="2.4" ry="1.7"/></svg>
+  </div>
+</main>
+
+<!-- the light rig (order matters: tint → dark → fx) -->
+<canvas id="tint" class="rig"></canvas>
+<canvas id="dark" class="rig"></canvas>
+<canvas id="fx" class="rig"></canvas>
+
+<div class="hint" id="hint"><span class="desk">click to switch on the torch</span><span class="touch">tap to switch on the torch</span></div>
+<div class="toast" id="toast"></div>
+<div class="help" id="help" hidden>
+  <b>Filming controls</b>
+  <dl>
+    <dt>Click</dt><dd>torch on (first click)</dd>
+    <dt>Shake</dt><dd>new batteries</dd>
+    <dt>R</dt><dd>reset to dark</dd>
+    <dt>H</dt><dd>hide cursor</dd>
+    <dt>B</dt><dd>battery drain on/off</dd>
+    <dt>L</dt><dd>lights on / off</dd>
+    <dt>F</dt><dd>fullscreen</dd>
+    <dt>M</dt><dd>mute</dd>
+    <dt>?</dt><dd>this panel</dd>
+  </dl>
+</div>
+
+<!-- Miso, for the Pawtrol card (cloned in by main.js) -->
+<template id="litCatTpl">
+  <svg class="lit-cat" viewBox="0 0 60 70" aria-hidden="true"><path class="tail" d="M44 63c10 0 13-8 10-16"/><ellipse cx="30" cy="51" rx="16" ry="17"/><circle cx="30" cy="25" r="12.5"/><path d="M18.5 20 19 5l9 9zM41.5 20 41 5l-9 9z"/><ellipse class="e" cx="25" cy="25" rx="2.7" ry="3.2"/><ellipse class="e" cx="35" cy="25" rx="2.7" ry="3.2"/><path class="p" d="M25 22.6v4.8M35 22.6v4.8"/></svg>
+</template>
+
+<script src="data.js"></script>
+<script src="audio.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
